@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Pixel Store</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Store </title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">👾 PIXEL STORE</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-item active" data-page="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-item" data-page="catalogo">Catálogo</a></li>
+                <li><a href="#" class="nav-item" data-page="nosotros">Nosotros</a></li>
+                <li><a href="#" class="nav-item" data-page="contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <span class="cart-text">CARRITO</span>
+            <div class="cart-box">🛒 <span id="cart-count">0</span></div>
+        </div>
+    </header>
+
+    <main id="content-area">
+        
+        <section id="inicio" class="page active">
+            <div class="hero">
+                <div class="hero-text">
+                    <h1 class="pixel-title">LEVEL UP YOUR <br><span class="neon">COLLECTION</span></h1>
+                    <p>Figuras exclusivas, calidad premium para coleccionistas legendarios.</p>
+                    <button class="btn-pixel" onclick="navigateTo('catalogo')">IR AL CATÁLOGO</button>
+                </div>
+                <div class="hero-img-container">
+                    <img src="https://i.imgur.com/RpGVqrB.jpeg[/img]" alt="Pixel Art Hero" class="hero-gif">
+                </div>
+            </div>
+            <h2 class="section-title">Lo más vendido</h2>
+            <div class="products-grid" id="featured-container"></div>
+        </section>
+
+        <section id="catalogo" class="page">
+            <h1 class="section-title">Catálogo Oficial</h1>
+            <div class="category-bar">
+                <button class="filter-btn active" data-cat="all">TODOS</button>
+                <button class="filter-btn" data-cat="Shonen">JUJUTSU KAISEN</button>
+                <button class="filter-btn" data-cat="Seinen">ONE PIECE</button>
+                <button class="filter-btn" data-cat="Chibi">DEMON SLAYER</button>
+                <button class="filter-btn" data-cat="Limited">SPY X FAMILY</button>
+            </div>
+            <div class="products-grid" id="products-container"></div>
+        </section>
+
+        <section id="nosotros" class="page">
+    <div class="about-layout">
+        <div class="about-image-container">
+            <img src="https://i.imgur.com/mjpAEeH.png" alt="Joelis - Creadora" class="profile-img">
+            <div class="img-frame"></div>
+        </div>
+        <div class="about-card">
+            <h1 class="section-title">Sobre Nosotros</h1>
+            <p>En Pixel Store, transformamos la nostalgia en piezas de colección tangibles. Cada figura es diseñada para capturar la esencia de tus personajes favoritos del anime.</p>
+            <p>Nuestra misión es llevar el arte digital a tu espacio físico con la más alta fidelidad y un estilo único.</p>
+            
+            <div class="social-container">
+                <p class="social-title">CONÉCTATE CONMIGO:</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/joelis_choez?igsh=MXBzaWFyajZub2o1aQ%3D%3D&utm_source=qr" class="social-btn">INSTAGRAM</a>
+                    <a href="https://www.tiktok.com/@_jmelanie?_r=1&_t=ZS-93T2FTayiae" class="social-btn">TIKTOK</a>
+                    <a href="https://www.facebook.com/share/1C1pYGGYbD/?mibextid=wwXIfr" class="social-btn">FACEBOOK</a>
+                </div>
+            </div>
+
+            <div class="values">
+                <div class="value-item">⭐ CALIDAD TOP</div>
+                <div class="value-item">📦 ENVÍO SEGURO</div>
+                <div class="value-item">🎨 ARTE ÚNICO</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section id="contacto" class="page">
+            <h1 class="section-title">Contacto</h1>
+            <div class="contact-wrapper">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('¡Mensaje enviado con éxito!')">
+                    <input type="text" placeholder="NOMBRE DE USUARIO" required>
+                    <input type="email" placeholder="TU EMAIL" required>
+                    <textarea placeholder="¿EN QUÉ PODEMOS AYUDARTE?" rows="5"></textarea>
+                    <button type="submit" class="btn-pixel">ENVIAR REPUESTA</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <footer class="pixel-footer">
+        <p>© 2026 PIXEL STORE | DESIGNED BY JOELIS</p>
+    </footer>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
